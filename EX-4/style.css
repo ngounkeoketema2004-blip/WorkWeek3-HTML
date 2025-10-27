@@ -1,0 +1,113 @@
+/* --- Basic Style Reset --- */
+:root {
+    --primary-color: #333333; /* Basic dark gray/black */
+    --background-color: #f4f4f4; /* Light gray background */
+    
+}
+
+body {
+    /* Basic font and background */
+    font-family: Arial, sans-serif;
+    background: var(--background-color); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.profile-card {
+    /* Basic box style */
+    background: #ffffff;
+    border: 1px solid #cccccc; /* Simple border */
+    border-radius: 5px; /* Minimal rounding */
+    box-shadow: none; /* Removed shadow */
+    width: 300px;
+    text-align: center;
+    padding: 20px;
+}
+
+.profile-card:hover {
+    transform: none; /* Removed subtle scale up */
+    box-shadow: none;
+}
+
+.img-container {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 10px;
+    overflow: hidden;
+    border-radius: 50%;
+    /* Basic border */
+    border: 3px solid var(--primary-color);
+    box-shadow: none;
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+}
+
+.profile-card h2 {
+    color: var(--primary-color);
+    margin: 10px 0 5px;
+    font-size: 22px;
+}
+
+/* Style for the profession */
+.profession {
+    color: var(--primary-color);
+    font-size: 14px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.bio {
+    font-size: 13px;
+    color: #555555;
+    margin: 15px 0;
+    line-height: 1.4;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 15px;
+    margin: 10px 0 15px;
+    /* Basic button color */
+    background: var(--primary-color);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 3px;
+    box-shadow: none;
+    /* Minimal transition */
+    transition: background 0.2s;
+    font-weight: normal;
+}
+
+.btn:hover {
+    /* Simple hover change */
+    background: #555555;
+    box-shadow: none;
+}
+
+.social-media {
+    border-top: 1px solid #cccccc; /* Basic separator line */
+    padding-top: 10px;
+}
+
+.social-media a {
+    text-decoration: none;
+    color: #555555;
+    margin: 0 5px;
+    font-size: 18px;
+    /* Minimal transition */
+    transition: color 0.2s;
+}
+
+.social-media a:hover {
+    /* Basic hover color */
+    color: var(--primary-color);
+    transform: none;
+}

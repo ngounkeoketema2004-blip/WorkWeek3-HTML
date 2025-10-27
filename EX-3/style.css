@@ -1,0 +1,25 @@
+body {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.btn {
+    background-color: #815406;  
+    border: 3px solid #04c396;  
+    color: rgb(213, 121, 121);
+    padding: 15px 40px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.btn:hover {
+    background-color: #8e3c7a;  
+    border-color: #662b57;      
+}
